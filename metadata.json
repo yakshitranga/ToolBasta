@@ -1,0 +1,6 @@
+{
+  "name": "ToolBasta",
+  "description": "Private, offline-ready sketchbook of everyday file tools that run entirely in your browser. Your files never leave your device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
